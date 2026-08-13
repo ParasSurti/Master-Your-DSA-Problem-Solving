@@ -17,8 +17,8 @@ public class ICPC
     }
     public boolean hasAppearedBefore(char ch, String str, int i )
     {
-        if(i < 0) return true;
-        if(ch == Character.toUpperCase(str.charAt(i))) return false;
+        if(i < 0) return false;
+        if(ch == Character.toUpperCase(str.charAt(i))) return true;
         return hasAppearedBefore(ch,str,i - 1);
     }
 }
